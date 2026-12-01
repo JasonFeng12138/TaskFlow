@@ -22,3 +22,7 @@ TaskFlow 是一个团队协作工作台。成员可以分派和安排任务、�
 本地运行使用 `backend/compose.yaml`。应用容器同时提供网页和 API，PostgreSQL 使用 Docker 命名卷，任务附件使用可配置的服务器目录。
 
 仓库提供 `backend/.env.example` 作为配置模板。真实环境配置、体验账号配置、密钥、附件、数据库备份和构建产物应保存在本地。
+
+## 开源许可
+
+TaskFlow 的前端和后端代码采用 [MIT 许可证](LICENSE)。第三方依赖适用其各自的许可证。

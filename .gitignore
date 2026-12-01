@@ -1,0 +1,41 @@
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+*.env
+.envrc
+.npmrc
+*.local
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+credentials.json
+secrets.json
+.secrets/
+
+# Dependencies, build output, and test artifacts
+node_modules/
+dist/
+dist-ssr/
+coverage/
+*.tsbuildinfo
+*.log
+
+# Uploaded files and database backups
+/backend/storage/
+/backend/backups/
+/backups/
+*.dump
+*.backup
+*.bak
+*.sql.gz
+*.sqlite
+*.sqlite3
+
+# Local tooling and operating system files
+.DS_Store
+/.impeccable/config.local.json
+/.impeccable/live/sessions/

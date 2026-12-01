@@ -1,0 +1,6 @@
+
+[
+  { "id": "p1", "name": "iOS App Development", "description": "Mobile app project" },
+  { "id": "p2", "name": "Marketing Q4", "description": "Q4 Campaigns" },
+  { "id": "p3", "name": "Website Refactor", "description": "Next.js migration" }
+]

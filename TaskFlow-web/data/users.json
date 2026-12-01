@@ -1,0 +1,8 @@
+
+{
+  "u1": { "id": "u1", "name": "Alice Lee", "initials": "AL", "color": "bg-emerald-200 text-emerald-700" },
+  "u2": { "id": "u2", "name": "Bob Oden", "initials": "BO", "color": "bg-amber-200 text-amber-700" },
+  "u3": { "id": "u3", "name": "John Doe", "initials": "JD", "color": "bg-blue-200 text-blue-700" },
+  "u4": { "id": "u4", "name": "Mike Ross", "initials": "MR", "color": "bg-purple-200 text-purple-700" },
+  "u5": { "id": "u5", "name": "Sarah Ann", "initials": "SA", "color": "bg-rose-200 text-rose-700" }
+}

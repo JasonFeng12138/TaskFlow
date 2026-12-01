@@ -1,0 +1,64 @@
+
+[
+  {
+    "id": "t1",
+    "projectId": "p1",
+    "title": "Design First UI Prototype",
+    "description": "Reference Apple Human Interface Guidelines.",
+    "status": "TODO",
+    "priority": "HIGH",
+    "tags": ["DESIGN"],
+    "assigneeIds": ["u1", "u5"],
+    "dueDate": "Dec 20",
+    "attachmentCount": 2,
+    "commentCount": 0,
+    "progress": 0,
+    "createdAt": "2024-12-01T10:00:00Z",
+    "checklist": [
+      { "id": "c1", "title": "Sketch initial wireframes", "isCompleted": false },
+      { "id": "c2", "title": "Review with design lead", "isCompleted": false }
+    ]
+  },
+  {
+    "id": "t3",
+    "projectId": "p2",
+    "title": "Q4 Social Media Plan",
+    "description": "Drafting posts for Instagram and Twitter.",
+    "status": "IN_PROGRESS",
+    "priority": "HIGH",
+    "tags": ["MARKETING"],
+    "assigneeIds": ["u3"],
+    "dueDate": "Tomorrow",
+    "attachmentCount": 1,
+    "commentCount": 4,
+    "progress": 50,
+    "createdAt": "2024-12-05T08:30:00Z",
+    "startedAt": "2024-12-06T14:20:00Z",
+    "checklist": [
+      { "id": "c3", "title": "Draft Twitter copy", "isCompleted": true },
+      { "id": "c4", "title": "Design Instagram assets", "isCompleted": false }
+    ]
+  },
+  {
+    "id": "t4",
+    "projectId": "p2",
+    "title": "Budget Review",
+    "description": "Quarterly financial overview.",
+    "status": "COMPLETED",
+    "priority": "MEDIUM",
+    "tags": ["LEGAL"],
+    "assigneeIds": ["u1"],
+    "dueDate": "Dec 15",
+    "attachmentCount": 0,
+    "commentCount": 2,
+    "completed": true,
+    "progress": 100,
+    "createdAt": "2024-12-01T09:00:00Z",
+    "startedAt": "2024-12-02T11:00:00Z",
+    "completedAt": "2024-12-10T17:45:00Z",
+    "checklist": [
+      { "id": "c5", "title": "Extract Q3 data", "isCompleted": true },
+      { "id": "c6", "title": "Finalize report PDF", "isCompleted": true }
+    ]
+  }
+]

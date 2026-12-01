@@ -1,0 +1,8 @@
+
+[
+  { "id": "tag-1", "name": "DESIGN" },
+  { "id": "tag-2", "name": "DEV" },
+  { "id": "tag-3", "name": "RESEARCH" },
+  { "id": "tag-4", "name": "MARKETING" },
+  { "id": "tag-5", "name": "LEGAL" }
+]

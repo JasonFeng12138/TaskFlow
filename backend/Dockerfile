@@ -1,8 +1,8 @@
 FROM node:24-bookworm-slim AS web
 WORKDIR /build
-COPY TaskFlow-web/package.json TaskFlow-web/package-lock.json ./
+COPY frontend/package.json frontend/package-lock.json ./
 RUN npm ci --ignore-scripts --no-audit --no-fund --fetch-retries=1 --fetch-timeout=20000
-COPY TaskFlow-web/ ./
+COPY frontend/ ./
 RUN npm run build
 
 FROM node:24-bookworm-slim

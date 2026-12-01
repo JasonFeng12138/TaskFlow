@@ -67,7 +67,7 @@ TaskFlow 支持小团队分派任务、更新进度、共享附件和讨论交�
 ### 7. 周报导出
 
 - 在仪表盘切换到「项目进度」，选择自己拥有的项目，点击下拉框旁的「导出周报」，选择日期范围后下载 CSV。CSV 包括已完成、进行中和逾期任务。导出权限仅授予所选项目的所有者。
-- 本地运行版本已用现有体验账号实际下载 CSV。隔离测试覆盖三类任务、跨周未结任务、中文、空报表，以及管理员与普通成员的导出拒绝。实现见[周报弹窗](../TaskFlow-web/components/WeeklyReportDialog.tsx)和[周报接口](../backend/src/weekly-reports.js)。
+- 本地运行版本已用现有体验账号实际下载 CSV。隔离测试覆盖三类任务、跨周未结任务、中文、空报表，以及管理员与普通成员的导出拒绝。实现见[周报弹窗](../frontend/components/WeeklyReportDialog.tsx)和[周报接口](../backend/src/weekly-reports.js)。
 
 ## 待开发功能
 
@@ -86,5 +86,5 @@ TaskFlow 支持小团队分派任务、更新进度、共享附件和讨论交�
 ## 实施约定
 
 - 延续 React、Express、PostgreSQL 和 Docker 部署。排期、评论与通知使用现有项目权限模型，继续保持 Gemini 停用。
-- 每项落地时同步维护相关的[接口文档](../backend/docs/api.md)、[系统设计](../backend/docs/design.md)、[数据库文档](../backend/docs/database.md)和[界面规范](../TaskFlow-web/docs/ui-design.md)。涉及数据库结构的功能添加顺序迁移，并用已有数据验证升级。
+- 每项落地时同步维护相关的[接口文档](../backend/docs/api.md)、[系统设计](../backend/docs/design.md)、[数据库文档](../backend/docs/database.md)和[界面规范](../frontend/docs/ui-design.md)。涉及数据库结构的功能添加顺序迁移，并用已有数据验证升级。
 - 验收按[项目维护约定](../AGENTS.md)执行。功能至少覆盖两个独立成员会话的协作场景，新增项目资源时验证非成员访问。正式多人使用前，按[部署说明](../backend/README.md)演练一次数据库和附件目录的联合恢复。

@@ -13,7 +13,7 @@ TaskFlow 是一个团队协作工作台。成员可以分派和安排任务、�
 - [功能清单与迭代建议](docs/functional-roadmap.md)
 - [产品背景与用户场景](PRODUCT.md)
 - [后端部署和运维](backend/README.md)
-- [前端本地开发](TaskFlow-web/README.md)
+- [前端本地开发](frontend/README.md)
 - [接口文档](backend/docs/api.md)
 - [系统设计](backend/docs/design.md)
 - [数据库和迁移](backend/docs/database.md)

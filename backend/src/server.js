@@ -27,7 +27,7 @@ if (!Number.isInteger(maxBytes) || maxBytes < 1 || maxBytes > 1024 ** 3) {
   throw new Error('MAX_UPLOAD_BYTES must be an integer between 1 and 1073741824.');
 }
 const storage = path.resolve(process.env.ATTACHMENT_DIR || fileURLToPath(new URL('../storage/', import.meta.url)));
-const frontend = path.resolve(process.env.WEB_DIST || fileURLToPath(new URL('../../TaskFlow-web/dist/', import.meta.url)));
+const frontend = path.resolve(process.env.WEB_DIST || fileURLToPath(new URL('../../frontend/dist/', import.meta.url)));
 const files = await attachmentRoutes(storage, maxBytes);
 
 const app = express();

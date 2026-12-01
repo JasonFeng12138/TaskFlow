@@ -1,4 +1,4 @@
-# TaskFlow Web
+# TaskFlow 前端
 
 React 18、TypeScript 和 Vite 实现的协作工作台。前端通过同源 `/api` 访问后端。看板、清单、时间轴、任务详情和项目成员使用数据库里的团队数据。`data/` 中的旧用户、任务和项目 JSON 保留为演示资料，`tags.json` 提供标签建议。
 
@@ -28,7 +28,7 @@ React 18、TypeScript 和 Vite 实现的协作工作台。前端通过同源 `/a
 
 ## 本地开发
 
-先在 `../backend/` 按[后端 README](../backend/README.md)启动 Docker 服务，再在本目录运行以下命令。
+先在 `backend/` 按[后端 README](../backend/README.md)启动 Docker 服务，再切换到工作区的 `frontend/` 目录运行以下命令。
 
 ```bash
 npm ci

@@ -39,6 +39,6 @@ TaskFlow 把项目排期、执行进度和交接材料放进同一个团队工�
 ## Evidence on Hand
 
 - [功能清单与验收场景](docs/functional-roadmap.md)
-- [前端功能和本地开发](TaskFlow-web/README.md)
-- [界面规范](TaskFlow-web/docs/ui-design.md)
+- [前端功能和本地开发](frontend/README.md)
+- [界面规范](frontend/docs/ui-design.md)
 - [权限、任务状态和数据同步](backend/docs/design.md)

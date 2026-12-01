@@ -1,6 +1,6 @@
 # TaskFlow 维护说明
 
-- `TaskFlow-web/` 是 React 前端；`backend/` 是 Express API、Docker Compose、SQL 迁移和后端文档。
+- `frontend/` 是 React 前端，`backend/` 是 Express API、Docker Compose、SQL 迁移和后端文档。
 - 任何结构改动都要在同一次提交或变更中更新受影响的文档。开始时定位相关文档，结束前核对代码、文档与验证结果。
 - 接口路径、参数、返回值、状态码、权限或行为变化时，更新 `backend/docs/api.md` 和受影响的调用方、集成测试。
 - 表、字段、索引、外键、数据约束或迁移机制变化时，新增顺序编号的 SQL 迁移并更新 `backend/docs/database.md`。已应用的迁移文件保持原样。

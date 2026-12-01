@@ -61,4 +61,6 @@ flowchart LR
 
 ## 运行范围
 
+React 前端源码位于 `frontend/`，Express 服务及 Compose 配置位于 `backend/`。Docker 从工作区构建前端并将产物放入应用镜像的 `/app/web`。直接在本机运行 Express 时，静态文件默认从 `frontend/dist/` 读取。
+
 当前部署面向单个应用实例和一个服务器附件目录。站内通知覆盖任务分派、评论提及、临期及逾期。邮件邀请和密码重置属于后续功能。
